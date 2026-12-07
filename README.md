@@ -9,14 +9,14 @@ Project: The look ecommerce
 ---
 ##Analysis
 
-###1. Product Analysis
+### 1. Product Analysis
 ```
 SELECT order_id, status, created_at
 FROM `bigquery-public-data.thelook_ecommerce.products`
 LIMIT 20;
 ```
 
-###2. Identify Premium Product
+### 2. Identify Premium Product
 ```
 SELECT
 *name,
@@ -28,7 +28,7 @@ WHERE retail_price > 100
 ORDER BY retail_price DESC;
 ```
 
-###3. Evaluation Product Category
+### 3. Evaluation Product Category
 ```
 SELECT
 *category,
@@ -38,7 +38,7 @@ GROUP BY category
 ORDER BY total_produk DESC;
 ```
 
-###4. Getting to Know Customers and Orders
+### 4. Getting to Know Customers and Orders
 ```
 SELECT
 *o.order_id,
@@ -51,7 +51,7 @@ INNER JOIN `bigquery-public-data.thelook_ecommerce.users` AS u
 ON o.user_id = u.id;
 ```
 
-###5. Sales Analysis by Category
+### 5. Sales Analysis by Category
 ```
 SELECT
 *p.category,
