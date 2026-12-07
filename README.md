@@ -7,7 +7,7 @@ SQL data analysis tasks using Google BigQuery dataset on the public thelook_ecom
 Nama: Erizkya <br>
 Project: The look ecommerce
 ---
-##Analysis
+## Analysis
 
 ### 1. Product Analysis
 ```
@@ -62,3 +62,14 @@ ON oi.product_id = p.id
 GROUP BY p.category
 ORDER BY total_penjualan DESC;
 ```
+## 💡 Key Business Insights
+
+### 📦 Product Catalog Distribution (Task #3)
+* **Dominance of Everyday Basics:** Daily essentials lead the catalog—led by **Intimates (2,363)**, **Jeans (1,999)**, and **Tops & Tees (1,868)**, making up over **21%** of total inventory (29,120 SKUs).
+* **Limited Niche Inventory:** **Clothing Sets (37)** and **Jumpsuits & Rompers (162)** have the fewest variations, reflecting cautious stocking for slower-moving items.
+* **Category Overlap:** Similar categories are fragmented (e.g., *Socks* vs. *Socks & Hosiery*, *Pants* vs. *Pants & Capris*) and should be consolidated for cleaner navigation.
+
+### 💰 Sales Revenue Performance (Task #5)
+* **High-Ticket Items Drive Revenue:** **Outerwear & Coats ($1.34M)** and **Jeans ($1.25M)** are the top revenue generators, proving that higher price points outweigh sheer catalog volume.
+* **High Efficiency in Formalwear:** **Suits & Sport Coats ($641.7K)** ranks in the top 5 for revenue despite ranking 18th in product count (739 SKUs).
+* **Catalog vs. Revenue Gap in Intimates:** Despite having the largest catalog (2,363 SKUs), **Intimates** ranks 11th in revenue (**$457.4K**), signaling a need to optimize inventory allocation toward higher-margin categories.
